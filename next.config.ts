@@ -335,12 +335,22 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/readerEasy",
+        destination: "/readereasy",
+        permanent: true,
+      },
+      {
         source: "/reader-easy",
         destination: "/readereasy",
         permanent: true,
       },
       {
         source: "/products/webclear",
+        destination: "/webclear",
+        permanent: true,
+      },
+      {
+        source: "/webClear",
         destination: "/webclear",
         permanent: true,
       },
@@ -365,6 +375,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/adBlocker",
+        destination: "/ad-blocker",
+        permanent: true,
+      },
+      {
         source: "/products/weblenses",
         destination: "/weblenses",
         permanent: true,
@@ -380,13 +395,38 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/webLenses",
+        destination: "/weblenses",
+        permanent: true,
+      },
+      {
         source: "/web-lenses",
         destination: "/weblenses",
         permanent: true,
       },
       {
+        source: "/elementHider",
+        destination: "/element-hider",
+        permanent: true,
+      },
+      {
         source: "/products/lumenview",
         destination: "/lumenview",
+        permanent: true,
+      },
+      {
+        source: "/lumenView",
+        destination: "/lumenview",
+        permanent: true,
+      },
+      {
+        source: "/emDoc",
+        destination: "/emdoc",
+        permanent: true,
+      },
+      {
+        source: "/meet-ottie",
+        destination: "/ottie",
         permanent: true,
       },
       {
@@ -411,6 +451,11 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/showfreespace",
+        destination: "/show-free-space",
+        permanent: true,
+      },
+      {
+        source: "/showFreeSpace",
         destination: "/show-free-space",
         permanent: true,
       },

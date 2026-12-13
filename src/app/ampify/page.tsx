@@ -5,10 +5,9 @@ import { AmpifyLandingView } from "@/components/ampify/ampify-landing-view";
 import { AMPIFY_FAQS } from "@/components/ampify/ampify-data";
 
 export const metadata: Metadata = {
-  title:
-    "Ampify for macOS — Smart 80% Charge Limit, Liquid-Wave Apple Devices & Live Watts",
+  title: "Ampify — Mac Battery 80% Limiter & Live Watts",
   description:
-    "Ampify is a native, open-source macOS battery longevity manager, Liquid-Wave Apple ecosystem battery monitor (iPhone, iPad, Watch, AirPods, Pencil, Siri Remote), and real-time 0.1 W per-app wattage telemetry utility.",
+    "Open-source macOS battery charge limiter (70%/80%/85%), Apple ecosystem device monitor, and live 0.1 W per-app power telemetry with zero tracking.",
   keywords: [
     "Ampify",
     "Ampify macOS",

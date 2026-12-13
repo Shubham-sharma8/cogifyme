@@ -25,10 +25,9 @@ import {
 } from "@/components/ui/platform-icons";
 
 export const metadata: Metadata = {
-  title:
-    "Helium Releases, What's New in v0.0.3 & Previous Versions (.DMG Download) | COGIFY",
+  title: "Helium Releases & Previous macOS Versions (DMG)",
   description:
-    "Download Helium v0.0.3 (Build 3, 8.4 MB DMG with GitHub Releases Auto-Updater) or previous versions v0.0.2 and v0.0.1 for macOS. Read the full What's New changelog, verify SHA-256 checksums, and explore the open-source Swift 6 repository at github.com/Shubham-sharma8/helium.",
+    "Download Helium v0.0.3 (8.4 MB DMG) or previous versions v0.0.2 and v0.0.1 for macOS with full changelogs, SHA-256 checksums, and MIT source code.",
   keywords: [
     "Helium download",
     "Helium v0.0.3 DMG",

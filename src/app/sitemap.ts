@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://cogify.me";
-  const lastModified = new Date("2026-11-07T00:00:00.000Z");
+  const lastModified = new Date("2026-12-13T00:00:00.000Z");
 
   return [
     {

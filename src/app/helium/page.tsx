@@ -4,12 +4,9 @@ import { HeliumLandingView } from "@/components/helium/helium-landing-view";
 import { HELIUM_FAQS } from "@/components/helium/helium-data";
 
 export const metadata: Metadata = {
-  title: {
-    absolute:
-      "Helium for Mac (v0.0.3 • Open Source) — Unlimited Pooled Google Drive, S3, R2, WebDAV & NAS Volume (/Volumes/Helium • 0 B on Disk) | COGIFY",
-  },
+  title: "Helium for Mac — Pool Google Drives & Cloud Drives",
   description:
-    "Helium v0.0.3 (Build 3) is an open-source (MIT) native Swift 6.0 macOS app with GitHub Releases Auto-Updater that mounts /Volumes/Helium in Finder pooling Google Drives (64 MiB RAID-0 striping) and 25+ S3, R2, B2, WebDAV, SFTP, SMB & External SSD presets with 5-Step Safe-Write Verification, Scheduled Add-Only Backups (⌘⇧K), and Time Travel (⌘⇧Y).",
+    "Open-source (MIT) Swift 6 macOS app that mounts /Volumes/Helium in Finder, pooling Google Drives, S3, R2, and WebDAV with 0 B used on disk.",
   keywords: siteConfig.helium.keywords,
   alternates: {
     canonical: `${siteConfig.url}/helium`,

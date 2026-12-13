@@ -5,10 +5,9 @@ import { WifyyLandingView } from "@/components/wifyy/wifyy-landing-view";
 import { WIFYY_FAQS } from "@/components/wifyy/wifyy-data";
 
 export const metadata: Metadata = {
-  title:
-    "Wifyy for macOS — 4-Hop Wi-Fi & Call Reliability Engine in Your Menu Bar",
+  title: "Wifyy — 4-Hop Mac Wi-Fi & Call Quality Monitor",
   description:
-    "Wifyy is a real-time 4-hop Wi-Fi & call reliability engine in your macOS menu bar. Isolate call lag across Mac radio, Wi-Fi RF airwaves, router, and upstream ISP in parallel. Featuring ITU-T Call MOS, 5-min pre-call calendar checks, upload bufferbloat detection, and 100% local privacy (0 telemetry).",
+    "Open-source macOS menu bar tool that isolates call lag across Mac radio, Wi-Fi RF, router, and ISP with Call MOS scoring and zero telemetry.",
   keywords: [
     "Wifyy",
     "Wifyy macOS",

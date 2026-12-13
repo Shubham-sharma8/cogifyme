@@ -4,12 +4,9 @@ import { FindyLandingView } from "@/components/findy/findy-landing-view";
 import { FINDY_FAQS } from "@/components/findy/findy-data";
 
 export const metadata: Metadata = {
-  title: {
-    absolute:
-      "Findy for Mac (v1.2 • Open Source) — Instant Plain-English File Search, Space Lens Treemap, Vision OCR & Smart Clean Up | COGIFY",
-  },
+  title: "Findy for Mac — Plain-English File Search & Space Lens",
   description:
-    "Findy v1.2 (Build 2) is an open-source (MIT) 4.5 MB native Swift & SwiftUI macOS workspace featuring Plain-English Search filter chips (⌘K), Space Lens storage treemap (⌘4), Trash-safe Smart Clean Up (⌘5), SHA-256 + Apple Vision Duplicate Finder (⌘6), 'Downloaded From' browser provenance, File Shelf drop basket (⌘7), Regex Batch Rename (⇧⌘R), and 100% on-device Vision OCR (⌘I).",
+    "Open-source (MIT) 4.5 MB Swift macOS file search, Space Lens treemap, SHA-256 duplicate finder, and local Apple Vision OCR with zero telemetry.",
   keywords: [
     "Findy Mac",
     "Findy macOS file search",

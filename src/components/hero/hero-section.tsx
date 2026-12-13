@@ -276,13 +276,18 @@ export const HeroSection = () => {
           </Link>
         </div>
 
-        <h1 className="hero-title text-[38px] sm:text-[52px] font-semibold tracking-[-0.045em] leading-[1.08] text-black dark:text-white flex flex-wrap items-center justify-center gap-x-2.5">
-          <span className="helumi-em font-medium italic">meet</span>
-          <span className="hero-tile w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-[#1a1a1f] border border-black/[0.08] dark:border-white/[0.12] shadow-sm inline-flex items-center justify-center">
-            <BrandLogo width={28} height={28} priority />
+        <h1 className="hero-title text-[38px] sm:text-[52px] font-semibold tracking-[-0.045em] leading-[1.08] text-black dark:text-white flex flex-col items-center justify-center">
+          <span className="inline-flex flex-wrap items-center justify-center gap-x-2.5">
+            <span className="helumi-em font-medium italic">meet</span>
+            <span className="hero-tile w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-[#1a1a1f] border border-black/[0.08] dark:border-white/[0.12] shadow-sm inline-flex items-center justify-center">
+              <BrandLogo width={28} height={28} priority />
+            </span>
+            <span className="helumi-em font-medium italic">cogify</span>
+            <span>.</span>
           </span>
-          <span className="helumi-em font-medium italic">cogify</span>
-          <span>.</span>
+          <span className="mt-2.5 text-[18px] sm:text-[22px] font-medium tracking-[-0.015em] text-black/75 dark:text-white/75">
+            Free Native macOS Apps, Safari Extensions &amp; Web Studios
+          </span>
         </h1>
 
         <p className="mt-3 mb-6 text-[16px] sm:text-[18px] text-black/65 dark:text-white/65 max-w-[42ch] mx-auto leading-[1.5] text-balance">
@@ -350,7 +355,7 @@ export const HeroSection = () => {
             </div>
           </div>
 
-          {/* 15-App Hairline Box Grid (5 columns x 3 rows on desktop, 3 on tablet) */}
+          {/* 22-App Hairline Box Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 border-l border-white/[0.09]">
             {COGIFY_APPS.map((app) => {
               const isHighlighted = hoveredId === app.id;
@@ -457,7 +462,7 @@ export const HeroSection = () => {
                 <div className="text-[11px] text-black/45 dark:text-white/45 mb-2.5 truncate">
                   {sol.apps}
                 </div>
-                <div className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-black dark:text-white group-hover: gap-2 transition-all">
+                <div className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-black dark:text-white group-hover:gap-2 transition-all">
                   <span>{sol.cta}</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </div>
@@ -485,6 +490,19 @@ export const HeroSection = () => {
           <Link href="/products" className="helumi-pill helumi-pill-light">
             <span>go to product page</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+          </Link>
+        </div>
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-4 text-[12.5px] font-medium text-black/60 dark:text-white/60">
+          <Link href="/compare" className="hover:text-black dark:hover:text-white underline underline-offset-4">
+            Compare vs. Paid Alternatives
+          </Link>
+          <span>·</span>
+          <Link href="/enterprise" className="hover:text-black dark:hover:text-white underline underline-offset-4">
+            Enterprise Fleet Audits
+          </Link>
+          <span>·</span>
+          <Link href="/helium/releases" className="hover:text-black dark:hover:text-white underline underline-offset-4">
+            Helium Releases
           </Link>
         </div>
       </section>

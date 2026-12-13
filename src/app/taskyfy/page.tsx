@@ -4,12 +4,9 @@ import { TaskyfyLandingView } from "@/components/taskyfy/taskyfy-landing-view";
 import { TASKYFY_FAQS } from "@/components/taskyfy/taskyfy-data";
 
 export const metadata: Metadata = {
-  title: {
-    absolute:
-      "Taskyfy — Minimal macOS Telemetry Studio & Plain-English Activity Monitor | Cogify",
-  },
+  title: "Taskyfy — Plain-English Mac Activity Monitor",
   description:
-    "Every metric on your Mac, clear in a second. Grouped processes, 230+ plain-English daemon explanations, 15-min memory leak detection, 7-day RAM advisor, live port radar, and 30-day SQLite WAL history. Native Swift. Open Source.",
+    "Open-source native Swift macOS telemetry studio: grouped process trees, 230+ plain-English daemon explanations, memory leak alerts, and live port radar.",
   keywords: [
     "Taskyfy",
     "Taskyfy Mac",

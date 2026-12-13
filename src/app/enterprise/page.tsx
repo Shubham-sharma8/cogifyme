@@ -25,7 +25,7 @@ const ENTERPRISE_FAQS: FaqItem[] = [
   {
     question: "How does COGIFY's enterprise PDF license replacement work?",
     answer:
-      "Organizations paying recurring seat licenses for bloated legacy suites (like Adobe Acrobat Pro or PDF Expert) can run a free enterprise pilot of EmDoc Workstation (5.0 MB native macOS binary, ~45 MB RAM). After evaluation and security auditing, we provide volume licensing at a fraction of legacy subscription costs.",
+      "Organizations paying recurring seat licenses for bloated legacy suites (like Adobe Acrobat Pro or PDF Expert) can run a free enterprise pilot of EmDoc Workstation (7.8 MB native macOS binary, ~45 MB RAM). After evaluation and security auditing, we provide volume licensing at a fraction of legacy subscription costs.",
   },
   {
     question: "Can our InfoSec and compliance team audit COGIFY binaries and network behavior?",
@@ -35,7 +35,7 @@ const ENTERPRISE_FAQS: FaqItem[] = [
   {
     question: "Can we commission COGIFY to build a custom native or web replacement for another expensive tool?",
     answer:
-      "Yes. In addition to our 14 live macOS, App Store, and Web Studio products, COGIFY partners directly with companies to architect custom C++20, Swift/AppKit, Safari WebKit, or client-side web studio replacements for high-cost commercial software.",
+      "Yes. In addition to our 22 live macOS, App Store, and Web Studio products, COGIFY partners directly with companies to architect custom C++20, Swift/AppKit, Safari WebKit, or client-side web studio replacements for high-cost commercial software.",
   },
 ];
 
@@ -143,7 +143,7 @@ export default function EnterprisePage() {
               href="/emdoc"
               className="px-6 py-3.5 rounded-xl bg-white hover:bg-zinc-100 text-zinc-800 hover:text-zinc-950 font-semibold text-sm border border-zinc-200/90 shadow-xs dark:bg-zinc-900 dark:hover:bg-zinc-800 dark:text-zinc-300 dark:hover:text-white dark:border-white/10 transition-colors"
             >
-              Explore EmDoc (5.0 MB)
+              Explore EmDoc (7.8 MB)
             </Link>
           </div>
         </div>
@@ -173,7 +173,7 @@ export default function EnterprisePage() {
             </div>
             <h3 className="text-xl font-bold text-zinc-900 dark:text-white">Free Trial & Evaluation</h3>
             <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-              Deploy EmDoc or our companion apps across your engineering, legal, or executive teams. Experience the 5.0 MB lightweight binary, ~45 MB RAM footprint, and instant cold launch with zero financial commitment.
+              Deploy EmDoc or our companion apps across your engineering, legal, or executive teams. Experience the 7.8 MB lightweight binary, ~45 MB RAM footprint, and instant cold launch with zero financial commitment.
             </p>
           </div>
 

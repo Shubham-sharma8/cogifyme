@@ -28,7 +28,7 @@ export const Footer = () => {
               <span>cogify</span>
             </Link>
             <p className="text-[12.5px] leading-relaxed text-[#52525B] dark:text-[#A1A1AA]">
-              15 free native macOS workstations, Safari extensions &amp; real-time web studios. Zero telemetry.
+              22 free native macOS workstations, Safari extensions &amp; real-time web studios. Zero telemetry.
             </p>
             <div className="pt-1">
               <ThemeToggle variant="pill" />
@@ -74,6 +74,11 @@ export const Footer = () => {
               <li>
                 <Link href="/ottie" className="hover:text-[#09090B] dark:hover:text-white transition-colors font-medium text-[#09090B] dark:text-white">
                   Meet Ottie Companion
+                </Link>
+              </li>
+              <li>
+                <Link href="/ampify" className="hover:text-[#09090B] dark:hover:text-white transition-colors font-medium text-[#09090B] dark:text-white">
+                  Ampify Battery
                 </Link>
               </li>
               <li>
@@ -166,22 +171,22 @@ export const Footer = () => {
               </li>
               <li>
                 <Link href="/products" className="hover:text-[#09090B] dark:hover:text-white transition-colors">
-                  All 15 Products
+                  All 22 Products
+                </Link>
+              </li>
+              <li>
+                <Link href="/helium/releases" className="hover:text-[#09090B] dark:hover:text-white transition-colors">
+                  Helium Releases
                 </Link>
               </li>
               <li>
                 <Link href="/releases" className="hover:text-[#09090B] dark:hover:text-white transition-colors">
-                  Release Archive
+                  EmDoc Releases
                 </Link>
               </li>
               <li>
                 <Link href="/compare" className="hover:text-[#09090B] dark:hover:text-white transition-colors">
                   Comparisons
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog" className="hover:text-[#09090B] dark:hover:text-white transition-colors">
-                  Engineering Blog
                 </Link>
               </li>
             </ul>

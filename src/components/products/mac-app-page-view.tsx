@@ -345,16 +345,19 @@ export function MacAppPageView({ app }: MacAppPageViewProps) {
           subtitle={`Installation, macOS compatibility, and privacy answers for ${app.name}.`}
           faqs={[
             {
-              q: `How do I download and install ${app.name} on my Mac?`,
-              a: `Click the "Download for macOS (${app.appSize})" button above to start an instant single-click download from our official GitHub Release. Open the downloaded .dmg file and drag ${app.shortName}.app into your Applications folder.`,
+              q: `What makes ${app.shortName} different from paid macOS alternatives?`,
+              a: `${app.tagline} ${app.features[0]?.description || app.shortDescription} It ships as a ${app.appSize} native Universal binary (${app.architecture}) with ${app.pricingModel}.`,
             },
             {
-              q: `Is ${app.shortName} signed with an Apple Developer ID and 100% free?`,
-              a: `Yes. ${app.name} (v${app.version}) is signed with Developer ID Application: Shubham Sharma (9TKKPN6F59) and is 100% free for individuals with zero subscriptions, zero ads, and zero telemetry.`,
+              q: `How do ${app.shortName}'s core capabilities work on ${app.minMacOsVersion}?`,
+              a: `${app.shortName} combines ${app.features
+                .slice(0, 3)
+                .map((f) => f.title)
+                .join(", ")} — engineered natively for ${app.platform} without Electron or background cloud agents.`,
             },
             {
-              q: `Does ${app.shortName} send any of my data to external servers?`,
-              a: `Never. ${app.shortName} executes 100% locally on your Mac (${app.minMacOsVersion}) with zero analytics SDKs and zero cloud uploads.`,
+              q: `How do I install ${app.name} and verify privacy?`,
+              a: `Download the ${app.appSize} .dmg (v${app.version}, bundle ID ${app.bundleId}) and drag ${app.shortName}.app to Applications. ${app.philosophy}`,
             },
           ]}
         />

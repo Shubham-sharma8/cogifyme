@@ -5,10 +5,9 @@ import { OttieLandingView } from "@/components/ottie/ottie-landing-view";
 import { OTTIE_FAQS, OTTIE_DMG_URL } from "@/components/ottie/ottie-data";
 
 export const metadata: Metadata = {
-  title:
-    "Meet Ottie for macOS — The Cutest White Otter & Robo Desk Companion",
+  title: "Meet Ottie — Mac Desk Companion & Break Timer",
   description:
-    "Ottie is a 23-channel spring-animated white otter & Cutest Robo companion living on your macOS desktop. Understands whether you're coding, watching YouTube, or chatting, dresses up in 54 costumes, performs 93 cute animations, and drapes 7 calming full-screen break walls for 20-20-20 eye rest, hydration, family calls, stair walks, and back stretches.",
+    "Spring-animated white otter & Cutest Robo companion for macOS with 54 costumes, 93 animations, and 7 calming full-screen break reminders.",
   keywords: [
     "Ottie",
     "Meet Ottie",

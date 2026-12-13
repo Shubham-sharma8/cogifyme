@@ -442,16 +442,19 @@ export function SafariAppPageView({ app }: SafariAppPageViewProps) {
           subtitle={`Technical architecture, Safari compatibility, and privacy answers for ${app.name}.`}
           faqs={[
             {
-              q: `Is ${app.name} completely free on the Apple App Store?`,
-              a: `Yes. ${app.name} (App Store ID ${app.appStoreId}) is 100% free for individuals across ${app.platform} with zero subscriptions, zero in-app purchases, and zero advertisements.`,
+              q: `What does ${app.name} do inside Safari on ${app.platform}?`,
+              a: `${app.tagline} ${app.features[0]?.description || app.shortDescription} ${app.features[1]?.description || ""}`.trim(),
             },
             {
-              q: `Does ${app.shortName} collect or transmit any of my Safari browsing history?`,
-              a: `No. ${app.shortName} executes 100% locally inside Apple's native WebKit Safari Extension sandbox. It contains zero analytics SDKs, makes zero outbound network requests, and never reads or transmits your browsing history.`,
+              q: `How do I enable ${app.shortName} in Safari on iPhone, iPad, or Mac?`,
+              a: `Install ${app.shortName} (v${app.version}, App Store ID ${app.appStoreId}) free from the Apple App Store, then enable it under Settings > Apps > Safari > Extensions (or Safari > Settings > Extensions on macOS). Core capabilities include ${app.features
+                .slice(0, 3)
+                .map((f) => f.title)
+                .join(", ")}.`,
             },
             {
-              q: `Which Apple devices and operating systems support ${app.shortName}?`,
-              a: `${app.shortName} is a universal native Safari extension supporting ${app.platform}. Once installed from the Apple App Store, enable it in Settings > Apps > Safari > Extensions.`,
+              q: `Is ${app.shortName} completely private and free?`,
+              a: `${app.philosophy} ${app.shortName} is ${app.pricingModel} and executes inside Apple's native WebKit extension sandbox without collecting browsing history.`,
             },
           ]}
         />

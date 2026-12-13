@@ -536,31 +536,6 @@ export const RELATED_APPS_BY_SLUG: Record<string, string[]> = {
   invert: ["readereasy", "element-hider", "lumenview"],
 };
 
-export const ALL_SHORT_APP_LINKS = [
-  { slug: "helium", name: "Helium", tag: "Drive Pool", href: "/helium", icon: siteConfig.helium.icon, pillar: "Mac" },
-  { slug: "findy", name: "Findy", tag: "File Search", href: "/findy", icon: siteConfig.findy.icon, pillar: "Mac" },
-  { slug: "taskyfy", name: "Taskyfy", tag: "Process Tree", href: "/taskyfy", icon: siteConfig.taskyfy.icon, pillar: "Mac" },
-  { slug: "wheelify", name: "Wheelify", tag: "Radial Wheel", href: "/wheelify", icon: siteConfig.wheelify.icon, pillar: "Mac" },
-  { slug: "screenify", name: "Screenify", tag: "Screen Studio", href: "/screenify", icon: siteConfig.screenify.icon, pillar: "Mac" },
-  { slug: "wifyy", name: "Wifyy", tag: "Wi-Fi 4-Hop", href: "/wifyy", icon: siteConfig.wifyy.icon, pillar: "Mac" },
-  { slug: "ottie", name: "Ottie", tag: "Mac Companion", href: "/ottie", icon: siteConfig.ottie.icon, pillar: "Mac" },
-  { slug: "ampify", name: "Ampify", tag: "80% Battery", href: "/ampify", icon: siteConfig.ampify.icon, pillar: "Mac" },
-  { slug: "emdoc", name: "EmDoc", tag: "PDF Suite", href: "/emdoc", icon: "/brand/emdoc-icon-sm.webp", pillar: "Mac" },
-  { slug: "klipora", name: "Klipora", tag: "Clipboard", href: "/klipora", icon: siteConfig.klipora.icon, pillar: "Mac" },
-  { slug: "lumenview", name: "LumenView", tag: "Display DDC", href: "/lumenview", icon: siteConfig.lumenview.icon, pillar: "Mac" },
-  { slug: "netguard", name: "NetGuard", tag: "Firewall", href: "/netguard", icon: siteConfig.netguard.icon, pillar: "Mac" },
-  { slug: "metricove", name: "Metricove", tag: "Menu Stats", href: "/metricove", icon: siteConfig.metricove.icon, pillar: "Mac" },
-  { slug: "show-free-space", name: "ShowFreeSpace", tag: "Disk Map", href: "/show-free-space", icon: siteConfig.showFreeSpace.icon, pillar: "Mac" },
-  { slug: "ad-blocker", name: "Ad Blocker", tag: "Safari Shield", href: "/ad-blocker", icon: siteConfig.adBlocker.icon, pillar: "Safari" },
-  { slug: "readereasy", name: "ReaderEasy", tag: "Bionic Reader", href: "/readereasy", icon: siteConfig.readereasy.icon, pillar: "Safari" },
-  { slug: "webclear", name: "WebClear", tag: "Site Cleaner", href: "/webclear", icon: siteConfig.webclear.icon, pillar: "Safari" },
-  { slug: "weblenses", name: "WebLenses", tag: "Web Vitals", href: "/weblenses", icon: siteConfig.weblenses.icon, pillar: "Safari" },
-  { slug: "element-hider", name: "Element Hider", tag: "DOM Zapper", href: "/element-hider", icon: "/brand/Element-Hider/icon-sm.webp", pillar: "Safari" },
-  { slug: "invert", name: "Colour Invert", tag: "Dark Mode", href: "/invert", icon: "/brand/Invert/icon-sm.webp", pillar: "Safari" },
-  { slug: "biodata", name: "Biodata Studio", tag: "242 Templates", href: "/biodata", icon: siteConfig.biodata.icon, pillar: "Web" },
-  { slug: "ssb", name: "SSB Studio", tag: "DIPR Prep", href: "/ssb", icon: siteConfig.ssb.icon, pillar: "Web" },
-];
-
 interface OtherAppsShowcaseProps {
   currentSlug?: string;
   maxSpotlights?: number;
@@ -749,65 +724,23 @@ export function OtherAppsShowcase({
         ))}
       </div>
 
-      {/* Compact Ecosystem Dock Strip (All 22 Short URLs) */}
-      <div className="mt-10 rounded-[24px] bg-white dark:bg-[#141417] border border-black/[0.08] dark:border-white/[0.1] p-5 sm:p-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-          <div>
-            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#777] dark:text-[#888]">
-              Complete 22-App Dock · Direct Short URLs
-            </span>
-            <h3 className="text-base sm:text-lg font-bold text-[#111] dark:text-white">
-              Jump to any Cogify app
-            </h3>
-          </div>
-          <Link
-            href="/products"
-            className="inline-flex items-center gap-1 text-xs font-semibold text-[#006FFF] dark:text-[#60A5FA] hover:underline"
-          >
-            <span>View Full Product Catalog (/products)</span>
-            <ArrowUpRight className="w-3.5 h-3.5" />
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5">
-          {ALL_SHORT_APP_LINKS.map((item) => {
-            const isCurrent = item.slug === currentSlug;
-            return (
-              <Link
-                key={item.slug}
-                href={item.href}
-                aria-current={isCurrent ? "page" : undefined}
-                className={`group rounded-2xl p-2.5 border flex items-center gap-2.5 transition-all ${
-                  isCurrent
-                    ? "bg-[#111] text-white border-[#111] dark:bg-white dark:text-[#111] dark:border-white"
-                    : "bg-[#f5f5f5]/80 dark:bg-[#0b0b0d] border-black/[0.06] dark:border-white/[0.08] hover:bg-white dark:hover:bg-[#1a1a1f] hover:border-black/20 dark:hover:border-white/20"
-                }`}
-              >
-                <div className="relative w-9 h-9 rounded-[10px] overflow-hidden border border-black/10 dark:border-white/10 shrink-0 bg-white dark:bg-[#141417]">
-                  <Image
-                    src={item.icon}
-                    alt={item.name}
-                    fill
-                    className="object-cover"
-                    sizes="36px"
-                  />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="text-xs font-semibold truncate">{item.name}</div>
-                  <div
-                    className={`text-[10px] font-mono truncate ${
-                      isCurrent
-                        ? "text-white/75 dark:text-black/70"
-                        : "text-[#666] dark:text-[#a1a1aa]"
-                    }`}
-                  >
-                    {item.href}
-                  </div>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
+      {/* Slim Catalog & Benchmarks Link Bar */}
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+        <Link
+          href="/products"
+          className="inline-flex items-center gap-1 text-[#006FFF] dark:text-[#60A5FA] hover:underline"
+        >
+          <span>Explore all 22 Cogify apps</span>
+          <ArrowUpRight className="w-3.5 h-3.5" />
+        </Link>
+        <span className="text-black/25 dark:text-white/25">·</span>
+        <Link
+          href="/compare"
+          className="inline-flex items-center gap-1 text-[#555] dark:text-[#a1a1aa] hover:text-[#111] dark:hover:text-white"
+        >
+          <span>Compare vs. Paid Alternatives</span>
+          <ArrowUpRight className="w-3.5 h-3.5" />
+        </Link>
       </div>
     </section>
   );
