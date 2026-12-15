@@ -27,9 +27,10 @@ import {
 export const metadata: Metadata = {
   title: "Helium Releases & Previous macOS Versions (DMG)",
   description:
-    "Download Helium v0.0.3 (8.4 MB DMG) or previous versions v0.0.2 and v0.0.1 for macOS with full changelogs, SHA-256 checksums, and MIT source code.",
+    "Download Helium v1.0.0 (6.3 MB DMG) or previous archived versions v0.0.3, v0.0.2, and v0.0.1 for macOS with full changelogs, SHA-256 checksums, and MIT source code.",
   keywords: [
     "Helium download",
+    "Helium v1.0.0 DMG",
     "Helium v0.0.3 DMG",
     "Helium v0.0.2 DMG",
     "Helium v0.0.1 DMG",
@@ -44,9 +45,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Helium Releases, What's New in v0.0.3 & Previous Versions — Open-Source macOS Cloud Pool",
+      "Helium Releases, What's New in v1.0.0 & Previous Versions — Open-Source macOS Cloud Pool",
     description:
-      "Download Helium v0.0.3 (8.4 MB Universal DMG with GitHub Releases Auto-Updater), v0.0.2, or v0.0.1 from GitHub Releases (Shubham-sharma8/helium) with full release notes and SHA-256 verification.",
+      "Download Helium v1.0.0 (6.3 MB Universal DMG) or archived v0.0.3, v0.0.2, and v0.0.1 from GitHub Releases (Shubham-sharma8/helium) with full release notes and SHA-256 verification.",
     url: "https://cogify.me/helium/releases",
     type: "website",
     images: [
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
         url: "https://cogify.me/brand/Helium/02-helium-hero-finder-zero-bytes.png",
         width: 1440,
         height: 900,
-        alt: "Helium for macOS Release Archive & What's New in v0.0.3",
+        alt: "Helium for macOS Release Archive & What's New in v1.0.0",
       },
     ],
   },
@@ -65,6 +66,8 @@ export default function HeliumReleasesPage() {
   const releases = helium.releases ?? [];
   const latestRelease = releases[0];
   const previousReleases = releases.slice(1);
+  const latestInstallerFilename =
+    latestRelease.downloadUrl.split("/").pop() || "Helium.dmg";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -250,7 +253,7 @@ export default function HeliumReleasesPage() {
             <div className="py-6 flex flex-wrap items-center justify-between gap-4 border-b border-black/[0.06] dark:border-white/[0.08]">
               <div>
                 <p className="text-sm font-semibold text-[#111110] dark:text-[#f5f5f7]">
-                  Helium-{latestRelease.version}.dmg — Universal macOS Installer
+                  {latestInstallerFilename} — Universal macOS Installer (v{latestRelease.version})
                 </p>
                 <p className="text-xs text-[#666] dark:text-[#a1a1aa] mt-0.5">
                   {latestRelease.architecture} • {latestRelease.minMacOs} • Apple Developer ID Signed &amp; Notarized
@@ -259,7 +262,7 @@ export default function HeliumReleasesPage() {
 
               <div className="flex flex-wrap items-center gap-2.5">
                 <a
-                  href={latestRelease.downloadUrl}
+                  href="/Helium.dmg"
                   download
                   className="helumi-pill text-sm"
                 >
@@ -286,7 +289,7 @@ export default function HeliumReleasesPage() {
                 <div>
                   <div className="flex items-center gap-1.5 text-xs font-semibold text-[#111110] dark:text-[#f5f5f7] mb-1">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span>SHA-256 Checksum Verification (Helium-{latestRelease.version}.dmg)</span>
+                    <span>SHA-256 Checksum Verification ({latestInstallerFilename})</span>
                   </div>
                   <p className="text-[11.5px] font-mono break-all text-[#555] dark:text-[#a1a1aa] select-all">
                     {latestRelease.sha256}
@@ -294,28 +297,44 @@ export default function HeliumReleasesPage() {
                 </div>
                 <div className="flex items-center gap-1.5 text-[11px] font-mono text-[#666] dark:text-[#888] bg-white dark:bg-[#141417] px-3 py-2 rounded-xl border border-black/[0.06] dark:border-white/[0.06] shrink-0">
                   <Terminal className="w-3.5 h-3.5 shrink-0" />
-                  <span>shasum -a 256 Helium-{latestRelease.version}.dmg</span>
+                  <span>shasum -a 256 {latestInstallerFilename}</span>
                 </div>
               </div>
             </div>
 
-            {/* Full What's New in Helium v0.0.3 (Build 3) & v0.0.2 Architecture */}
+            {/* Full What's New in Helium v1.0.0 (Build 4) & Core Architecture */}
             <div className="pt-7">
               <div className="mb-6">
                 <span className="text-xs font-semibold uppercase tracking-[0.12em] text-emerald-700 dark:text-emerald-400">
-                  New in Helium v0.0.3 (Build 3) • Released November 10, 2026
+                  New in Helium v{latestRelease.version} (Build {latestRelease.build}) • Released {latestRelease.releaseDate}
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold tracking-[-0.025em] mt-1">
-                  GitHub Releases Auto-Updater, Persistent Multi-Drive Sign-In &amp; Refined Workspace
+                  Official v1.0.0 Release, Default Helium.dmg Installer &amp; Auto-Updater
                 </h3>
               </div>
 
-              {/* v0.0.3 Highlights Grid */}
+              {/* v1.0.0 Highlights Grid */}
               <div className="mb-8 grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="rounded-2xl bg-emerald-500/[0.06] border border-emerald-500/20 p-5">
                   <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
                     <Check className="w-3.5 h-3.5" />
-                    <span>New in v0.0.3 • Settings → Updates</span>
+                    <span>v1.0.0 (Build 4) • Default Helium.dmg</span>
+                  </div>
+                  <h4 className="text-base font-bold text-[#111110] dark:text-white">
+                    Slimmed 6.3 MB Universal DMG
+                  </h4>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#111110]/70 dark:text-white/70">
+                    Packaged as the default{" "}
+                    <code className="font-mono text-[11px]">Helium.dmg</code>{" "}
+                    universal binary (Apple Silicon &amp; Intel), Apple Developer
+                    ID signed and notarized for macOS 15.4+ and macOS 26 Tahoe.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-[#F7F7F7] dark:bg-white/[0.03] border border-[#E6E6E4] dark:border-white/10 p-5">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
+                    <Check className="w-3.5 h-3.5" />
+                    <span>Settings → Updates</span>
                   </div>
                   <h4 className="text-base font-bold text-[#111110] dark:text-white">
                     GitHub Releases Auto-Update
@@ -335,7 +354,7 @@ export default function HeliumReleasesPage() {
                 <div className="rounded-2xl bg-[#F7F7F7] dark:bg-white/[0.03] border border-[#E6E6E4] dark:border-white/10 p-5">
                   <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
                     <Check className="w-3.5 h-3.5" />
-                    <span>New in v0.0.3 • OAuth 2.0 PKCE</span>
+                    <span>OAuth 2.0 PKCE &amp; SwiftUI</span>
                   </div>
                   <h4 className="text-base font-bold text-[#111110] dark:text-white">
                     Persistent Multi-Drive Sign-In
@@ -346,26 +365,11 @@ export default function HeliumReleasesPage() {
                     macOS reboots.
                   </p>
                 </div>
-
-                <div className="rounded-2xl bg-[#F7F7F7] dark:bg-white/[0.03] border border-[#E6E6E4] dark:border-white/10 p-5">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
-                    <Check className="w-3.5 h-3.5" />
-                    <span>New in v0.0.3 • SwiftUI Polish</span>
-                  </div>
-                  <h4 className="text-base font-bold text-[#111110] dark:text-white">
-                    Refined Menu Bar &amp; Pool Layout
-                  </h4>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#111110]/70 dark:text-white/70">
-                    Top-aligned menu bar settings &amp; search panels plus a
-                    responsive two-row toolbar layout in the Google Drive Pool
-                    header that prevents text wrapping.
-                  </p>
-                </div>
               </div>
 
               <div className="mb-6">
                 <span className="text-xs font-semibold uppercase tracking-[0.12em] text-emerald-700 dark:text-emerald-400">
-                  Core v0.0.2 / v0.0.3 Architecture • 6 Major Feature Pillars
+                  Core Helium Architecture • 6 Major Feature Pillars
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold tracking-[-0.025em] mt-1">
                   25+ Multi-Protocol Cloud Presets, Safe-Write Canary, Backups &amp; Time Travel
@@ -472,7 +476,7 @@ export default function HeliumReleasesPage() {
           </div>
         </section>
 
-        {/* Previous Versions Archive (v0.0.1) */}
+        {/* Previous Versions Archive (v0.0.3 / v0.0.2 / v0.0.1) */}
         <section aria-labelledby="previous-helium-heading" className="mb-16">
           <div className="flex items-center justify-between gap-4 mb-6">
             <div>
@@ -488,7 +492,7 @@ export default function HeliumReleasesPage() {
               </h2>
             </div>
             <span className="text-xs font-mono text-[#666] dark:text-[#a1a1aa]">
-              {previousReleases.length} archived build
+              {previousReleases.length} archived {previousReleases.length === 1 ? "build" : "builds"}
             </span>
           </div>
 

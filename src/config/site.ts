@@ -2797,22 +2797,22 @@ export const siteConfig: SiteConfig = {
     tagline: "Unlimited pooled space for your Mac, without buying a new SSD.",
     subtitle: "Multi-Cloud & Google Drive Pool Volume in Finder (0 B on disk)",
     promotionalText:
-      "Helium v0.0.2 mounts a real local drive at /Volumes/Helium in macOS Finder that pools unlimited Google Drive accounts plus 25+ S3, R2, B2, WebDAV, SFTP, SMB & External SSD presets into one unified volume using 0 B on your Mac SSD.",
+      "Helium v1.0.0 mounts a real local drive at /Volumes/Helium in macOS Finder that pools unlimited Google Drive accounts plus 25+ S3, R2, B2, WebDAV, SFTP, SMB & External SSD presets into one unified volume using 0 B on your Mac SSD.",
     shortDescription:
       "Mount a real local drive at /Volumes/Helium in macOS Finder pooling unlimited Google Drives, S3/R2/B2, WebDAV, SFTP, SMB & External SSDs. Features 5-Step Safe-Write Verification, Scheduled Add-Only Mac Backups (⌘⇧K), Time Travel Snapshots (⌘⇧Y), and 0 B local disk usage.",
     fullDescription:
-      "Helium v0.0.2 (Build 2) mounts a real local drive at /Volumes/Helium in macOS Finder that pools N linked Google Drive accounts (with 64 MiB RAID-0 cross-account striping) alongside 25+ multi-protocol storage presets—including Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner, DigitalOcean Spaces, Storj, Tigris, Nextcloud/WebDAV, SFTP/SSH, SMB/Bonjour NAS, BYOK Dropbox/OneDrive/Box, and external USB/Thunderbolt SSDs. Includes 5-Step Safe-Write Verification, Scheduled Add-Only Mac Folder Backups (⌘⇧K), Time Travel Snapshots & 'Then vs. Now' Diffing (⌘⇧Y), Right-Hand File Inspector with Non-Destructive Conflict Resolution, Activity & Health (⌘⇧A) with HTTP Range 206 throughput charts, Executable Command Palette (⌃⌥O), and client-side zero-knowledge AES-256-GCM encryption.",
+      "Helium v1.0.0 (Build 4) mounts a real local drive at /Volumes/Helium in macOS Finder that pools N linked Google Drive accounts (with 64 MiB RAID-0 cross-account striping) alongside 25+ multi-protocol storage presets—including Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner, DigitalOcean Spaces, Storj, Tigris, Nextcloud/WebDAV, SFTP/SSH, SMB/Bonjour NAS, BYOK Dropbox/OneDrive/Box, and external USB/Thunderbolt SSDs. Includes 5-Step Safe-Write Verification, Scheduled Add-Only Mac Folder Backups (⌘⇧K), Time Travel Snapshots & 'Then vs. Now' Diffing (⌘⇧Y), Right-Hand File Inspector with Non-Destructive Conflict Resolution, Activity & Health (⌘⇧A) with HTTP Range 206 throughput charts, Executable Command Palette (⌃⌥O), and client-side zero-knowledge AES-256-GCM encryption.",
     philosophy:
       "iCloud and Dropbox download the whole file before you can open it — and a single cloud drive caps out fast. Helium links unlimited Google accounts and 25+ S3, WebDAV, SFTP, and NAS endpoints into one verified storage pool and only streams the bytes you're using, keeping 0 bytes used on your Mac.",
-    version: "0.0.3",
-    build: "3",
-    releaseDate: "November 10, 2026",
-    releaseDateIso: "2026-11-10",
-    sha256: "b9099e6c192d4662ae008bec4766c59f0d1dd911a0dc3f52eddc4edd5dcb88c8",
-    bytes: "8,842,531 bytes",
+    version: "1.0.0",
+    build: "4",
+    releaseDate: "December 15, 2026",
+    releaseDateIso: "2026-12-15",
+    sha256: "fa13d54fa5736a135f3f5134ff7a6a2d6d5e5599b5515ca584083eeae8321d6c",
+    bytes: "6,555,938 bytes",
     directPath: "/Helium.dmg",
-    appSize: "8.4 MB",
-    bundleId: "me.cogify.helium",
+    appSize: "6.3 MB",
+    bundleId: "com.cogify.helium",
     minMacOsVersion: "macOS 15.4+ / macOS 26 Tahoe",
     architecture: "Universal Binary (Apple Silicon arm64 & Intel x86_64)",
     primaryCategory: "Productivity",
@@ -2823,8 +2823,32 @@ export const siteConfig: SiteConfig = {
     releasesPath: "/helium/releases",
     license: "MIT License (Open Source)",
     downloadUrl:
-      "https://github.com/Shubham-sharma8/helium/releases/download/v0.0.3/Helium-0.0.3.dmg",
+      "https://github.com/Shubham-sharma8/helium/releases/download/v1.0.0/Helium.dmg",
     releases: [
+      {
+        version: "1.0.0",
+        build: "4",
+        releaseDate: "December 15, 2026",
+        releaseDateIso: "2026-12-15",
+        size: "6.3 MB",
+        bytes: "6,555,938 bytes",
+        sha256:
+          "fa13d54fa5736a135f3f5134ff7a6a2d6d5e5599b5515ca584083eeae8321d6c",
+        downloadUrl:
+          "https://github.com/Shubham-sharma8/helium/releases/download/v1.0.0/Helium.dmg",
+        githubTagUrl:
+          "https://github.com/Shubham-sharma8/helium/releases/tag/v1.0.0",
+        architecture: "Universal Binary (arm64 + x86_64)",
+        minMacOs: "macOS 15.4+ / macOS 26 Tahoe",
+        isLatest: true,
+        notes: [
+          "Helium v1.0.0 (Build 4) Official Release: Slimmed, Apple Developer ID signed & notarized 6.3 MB universal macOS installer distributed as default Helium.dmg.",
+          "GitHub Releases Auto-Update & Check for Updates (Settings → Updates): Directly checks github.com/Shubham-sharma8/helium/releases for new releases, displays release notes, and supports automatic or 1-click .dmg download and in-place installation to /Applications/Helium.app.",
+          "Persistent Multi-Account Google Drive Sign-In: Hardened OAuth 2.0 PKCE refresh token persistence in macOS Keychain with automatic account recovery across app restarts and macOS reboots.",
+          "Multi-Protocol & Multi-Provider Cloud Support (25+ Presets): Google Drive Pool (64 MiB RAID-0 cross-account striping), Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner, DigitalOcean Spaces, Storj DCS, Tigris, GCS HMAC, MinIO/Garage/Ceph, WebDAV, SFTP/SSH, SMB/Bonjour NAS, BYOK OAuth (Dropbox, OneDrive, Box), and External SSDs.",
+          "5-Step Safe-Write Verification (SafeWriteVerifier), Scheduled Add-Only Mac Folder Backups (⌘⇧K), Time Travel Snapshots & 'Then vs. Now' Diffing (⌘⇧Y), Right-Hand File Inspector & Conflict Resolution, Activity & Health (⌘⇧A), and Executable Command Palette (⌃⌥O).",
+        ],
+      },
       {
         version: "0.0.3",
         build: "3",
@@ -2840,7 +2864,7 @@ export const siteConfig: SiteConfig = {
           "https://github.com/Shubham-sharma8/helium/releases/tag/v0.0.3",
         architecture: "Universal Binary (arm64 + x86_64)",
         minMacOs: "macOS 15.4+ / macOS 26 Tahoe",
-        isLatest: true,
+        isLatest: false,
         notes: [
           "GitHub Releases Auto-Update & Check for Updates (Settings → Updates): Directly checks github.com/Shubham-sharma8/helium/releases for new releases, displays release notes, and supports automatic or 1-click .dmg download and in-place installation to /Applications/Helium.app.",
           "Persistent Multi-Account Google Drive Sign-In: Hardened OAuth 2.0 refresh token persistence and automatic account recovery across app restarts and macOS reboots.",
@@ -2946,11 +2970,11 @@ export const siteConfig: SiteConfig = {
     specifications: [
       { label: "Application Name", value: "Helium (helium)" },
       { label: "Open Source Repository", value: "github.com/Shubham-sharma8/helium (MIT License • Swift 6.0)" },
-      { label: "Latest Version", value: "v0.0.3 (Build 3) — Released November 10, 2026" },
+      { label: "Latest Version", value: "v1.0.0 (Build 4) — Released December 15, 2026" },
       { label: "Auto-Updater", value: "GitHub Releases Auto-Update (Settings → Updates • 1-Click In-Place Install)" },
-      { label: "Direct Download", value: "/Helium.dmg (8.4 MB • 8,842,531 bytes)" },
-      { label: "SHA-256 Checksum", value: "b9099e6c192d4662ae008bec4766c59f0d1dd911a0dc3f52eddc4edd5dcb88c8" },
-      { label: "Previous Versions", value: "v0.0.2 (8.4 MB) & v0.0.1 (5.3 MB) at /helium/releases" },
+      { label: "Direct Download", value: "/Helium.dmg (6.3 MB • 6,555,938 bytes)" },
+      { label: "SHA-256 Checksum", value: "fa13d54fa5736a135f3f5134ff7a6a2d6d5e5599b5515ca584083eeae8321d6c" },
+      { label: "Previous Versions", value: "v0.0.3 (8.4 MB), v0.0.2 (8.4 MB) & v0.0.1 (5.3 MB) at /helium/releases" },
       { label: "System Requirements", value: "macOS 15.4+ / macOS 26 Tahoe (Apple Silicon & Intel)" },
       { label: "Mount Point", value: "/Volumes/Helium (APFS Sparse Placeholder & HTTP Range 206 Streaming)" },
       { label: "Supported Protocols", value: "Google Drive Pool, S3/R2/B2/Wasabi, WebDAV, SFTP/SSH, SMB, BYOK OAuth & Local SSD (25+ Presets)" },

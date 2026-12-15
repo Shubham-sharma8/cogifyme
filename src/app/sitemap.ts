@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/helium`,
-      lastModified,
+      lastModified: new Date("2026-12-15T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.98,
       images: [
@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/helium/releases`,
-      lastModified,
+      lastModified: new Date("2026-12-15T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.92,
       images: [

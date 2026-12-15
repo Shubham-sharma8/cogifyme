@@ -11,10 +11,11 @@
 - **Landing Page**: https://cogify.me/helium
 - **Release History & What's New**: https://cogify.me/helium/releases
 - **Open-Source Repository (MIT License, Swift 6.0)**: https://github.com/Shubham-sharma8/helium
-- **Direct DMG Download (v0.0.3 Build 3 Latest)**: https://github.com/Shubham-sharma8/helium/releases/download/v0.0.3/Helium-0.0.3.dmg (Alias: https://cogify.me/Helium.dmg)
-- **SHA-256 Checksum (v0.0.3)**: `b9099e6c192d4662ae008bec4766c59f0d1dd911a0dc3f52eddc4edd5dcb88c8`
-- **Binary Size (v0.0.3)**: 8.4 MB Universal Binary DMG (8,842,531 bytes • Released November 10, 2026)
+- **Direct DMG Download (v1.0.0 Build 4 Latest)**: https://github.com/Shubham-sharma8/helium/releases/download/v1.0.0/Helium.dmg (Alias: https://cogify.me/Helium.dmg)
+- **SHA-256 Checksum (v1.0.0)**: `fa13d54fa5736a135f3f5134ff7a6a2d6d5e5599b5515ca584083eeae8321d6c`
+- **Binary Size (v1.0.0)**: 6.3 MB Universal Binary DMG (6,555,938 bytes • Released December 15, 2026)
 - **Previous Releases**:
+  - **v0.0.3 (Build 3)**: https://github.com/Shubham-sharma8/helium/releases/download/v0.0.3/Helium-0.0.3.dmg (8.4 MB • `b9099e6c192d4662ae008bec4766c59f0d1dd911a0dc3f52eddc4edd5dcb88c8` • Released November 10, 2026)
   - **v0.0.2 (Build 2)**: https://github.com/Shubham-sharma8/helium/releases/download/v0.0.2/Helium-0.0.2.dmg (8.4 MB • `197d07f184e59a3b7cd121978994cd349d92b16371366ecb56fcaeef0361d805` • Released November 10, 2026)
   - **v0.0.1 (Build 1)**: https://github.com/Shubham-sharma8/helium/releases/download/v0.0.1/Helium.dmg (5.3 MB • `45e6fc4e7c1af050843f8d1a8ca860a46fb8f2d7688edacf357adbf12f0fedea` • Released November 7, 2026)
 - **System Requirements**: macOS 15.4+ / macOS 26 Tahoe (Apple Silicon & Intel)

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "meet helium v0.0.3 (open source). — unlimited pooled space for your mac, without buying a new ssd.",
+      "meet helium v1.0.0 (open source). — unlimited pooled space for your mac, without buying a new ssd.",
     description:
       "100% open-source (MIT) macOS app with built-in Auto-Updater: pool unlimited Google Drive accounts + 25+ S3, R2, WebDAV, SFTP, and SMB presets into /Volumes/Helium in Finder with 0 B on your Mac SSD.",
     url: `${siteConfig.url}/helium`,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "meet helium v0.0.3 (open source). — unlimited pooled space for your mac, without buying a new ssd.",
+      "meet helium v1.0.0 (open source). — unlimited pooled space for your mac, without buying a new ssd.",
     description:
       "Open-source (MIT) macOS app mounting /Volumes/Helium in Finder pooling Google Drives, S3, R2, WebDAV & NAS into one volume with 0 B used on your Mac SSD.",
     images: [
@@ -52,15 +52,15 @@ export default function HeliumPage() {
     operatingSystem: "macOS 15.4+, macOS 26 Tahoe (Apple Silicon & Intel)",
     applicationCategory: "UtilitiesApplication",
     applicationSubCategory: "Cloud Storage & Virtual Filesystem",
-    softwareVersion: "0.0.3",
-    fileSize: "8.4 MB",
+    softwareVersion: "1.0.0",
+    fileSize: "6.3 MB",
     license: "https://opensource.org/licenses/MIT",
     codeRepository: "https://github.com/Shubham-sharma8/helium",
     downloadUrl:
-      "https://github.com/Shubham-sharma8/helium/releases/download/v0.0.3/Helium-0.0.3.dmg",
+      "https://github.com/Shubham-sharma8/helium/releases/download/v1.0.0/Helium.dmg",
     installUrl: `${siteConfig.url}/Helium.dmg`,
     releaseNotes: `${siteConfig.url}/helium/releases`,
-    datePublished: "2026-11-10",
+    datePublished: "2026-12-15",
     screenshot: [
       `${siteConfig.url}/brand/Helium/02-helium-hero-finder-zero-bytes.png`,
       `${siteConfig.url}/brand/Helium/03-helium-multi-drive-pool.png`,

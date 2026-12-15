@@ -41,7 +41,7 @@ import {
 const GITHUB_REPO_URL = "https://github.com/Shubham-sharma8/helium";
 const DIRECT_DMG_HREF = "/Helium.dmg";
 const SHA256_HASH =
-  "b9099e6c192d4662ae008bec4766c59f0d1dd911a0dc3f52eddc4edd5dcb88c8";
+  "fa13d54fa5736a135f3f5134ff7a6a2d6d5e5599b5515ca584083eeae8321d6c";
 
 function FeatureLineIcon({ type }: { type: WhatYouGetItem["iconType"] }) {
   const cls = "w-4 h-4 text-[#111110]/70 dark:text-white/75 shrink-0";
@@ -200,7 +200,7 @@ export function HeliumLandingView() {
           <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-[#161618] border border-[#E6E6E4] dark:border-white/10 text-[12px] text-[#111110]/70 dark:text-white/70 mb-6 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span className="font-semibold text-[#111110] dark:text-white">
-              helium v0.0.3 (build 3) · auto-updater
+              helium v1.0.0 (build 4) · auto-updater
             </span>
             <span className="text-[#111110]/30 dark:text-white/30">·</span>
             <a
@@ -250,7 +250,7 @@ export function HeliumLandingView() {
               className="inline-flex items-center justify-center gap-2.5 h-12 px-7 rounded-full bg-[#111110] dark:bg-white text-white dark:text-[#111110] text-[15px] font-medium shadow-[0_10px_28px_rgba(0,0,0,0.14)] hover:scale-[1.015] active:scale-[0.99] transition-all"
             >
               <AppleLogoIcon className="w-4 h-4 shrink-0 -mt-0.5" />
-              <span>download for mac (v0.0.3 · 8.4 MB)</span>
+              <span>download for mac (v1.0.0 · 6.3 MB)</span>
             </a>
             <a
               href={GITHUB_REPO_URL}
@@ -1411,7 +1411,7 @@ export function HeliumLandingView() {
         >
           <div id="pricing" className="lg:col-span-7 space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 text-[12px] font-semibold">
-              <span>free &amp; open source forever · v0.0.3 (build 3 · MIT)</span>
+              <span>free &amp; open source forever · v1.0.0 (build 4 · MIT)</span>
             </div>
             <h3 className="text-[28px] sm:text-[36px] font-semibold tracking-[-0.03em] leading-[1.12]">
               bring your own google drives, S3, R2 &amp; NAS.{" "}
@@ -1434,7 +1434,7 @@ export function HeliumLandingView() {
                 className="inline-flex items-center gap-2 h-11 px-6 rounded-full bg-[#111110] dark:bg-white text-white dark:text-[#111110] text-[14px] font-medium hover:opacity-90 transition-opacity"
               >
                 <AppleLogoIcon className="w-4 h-4 shrink-0 -mt-0.5" />
-                <span>download helium v0.0.3 (8.4 MB · free)</span>
+                <span>download helium v1.0.0 (6.3 MB · free)</span>
               </a>
               <a
                 href={GITHUB_REPO_URL}
@@ -1454,7 +1454,7 @@ export function HeliumLandingView() {
                 <span>
                   {copiedSha
                     ? "Copied SHA-256!"
-                    : "SHA-256: b9099e6c...cb88c8"}
+                    : "SHA-256: fa13d54f...321d6c"}
                 </span>
               </button>
               <Link
@@ -1566,7 +1566,7 @@ export function HeliumLandingView() {
               className="inline-flex items-center justify-center gap-2.5 h-12 px-8 rounded-full bg-[#111110] dark:bg-white text-white dark:text-[#111110] text-[15px] font-medium shadow-[0_10px_28px_rgba(0,0,0,0.16)] hover:scale-[1.015] transition-transform"
             >
               <AppleLogoIcon className="w-4 h-4 shrink-0 -mt-0.5" />
-              <span>download for mac (v0.0.3 · 8.4 MB)</span>
+              <span>download for mac (v1.0.0 · 6.3 MB)</span>
             </a>
             <a
               href={GITHUB_REPO_URL}
@@ -1581,7 +1581,7 @@ export function HeliumLandingView() {
               href="/helium/releases"
               className="inline-flex items-center justify-center gap-1.5 h-12 px-5 rounded-full bg-[#F7F7F7] dark:bg-white/10 border border-[#E6E6E4] dark:border-white/10 text-[13px] font-medium text-[#111110]/75 dark:text-white/75 hover:text-[#111110] transition-colors"
             >
-              <span>What&apos;s New &amp; Previous Releases (v0.0.2 / v0.0.1) →</span>
+              <span>What&apos;s New &amp; Previous Releases (v0.0.3 / v0.0.2 / v0.0.1) →</span>
             </Link>
           </div>
 

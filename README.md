@@ -12,7 +12,7 @@
 
 ## 14 Native macOS Workstations (Signed `.DMG`)
 
-1. **[Helium for Mac (`v0.0.3`, Open Source)](https://cogify.me/helium)** ([Releases](https://cogify.me/helium/releases) · [Source](https://github.com/Shubham-sharma8/helium)) — Mounts `/Volumes/Helium` in macOS Finder pooling unlimited Google Drives, S3, R2, and WebDAV with **0 B on disk**.
+1. **[Helium for Mac (`v1.0.0`, Open Source)](https://cogify.me/helium)** ([Releases](https://cogify.me/helium/releases) · [Source](https://github.com/Shubham-sharma8/helium)) — Mounts `/Volumes/Helium` in macOS Finder pooling unlimited Google Drives, S3, R2, and WebDAV with **0 B on disk**.
 2. **[Findy (`v1.2`, Open Source)](https://cogify.me/findy)** ([Source](https://github.com/Shubham-sharma8/findy)) — Plain-English file search, Space Lens treemap, SHA-256 duplicate finder, and local Apple Vision OCR.
 3. **[Taskyfy (`v2.0`, Open Source)](https://cogify.me/taskyfy)** ([Source](https://github.com/Shubham-sharma8/taskyfy)) — Minimal macOS telemetry studio & plain-English Activity Monitor with 230+ explained daemons and port radar.
 4. **[Wheelify (`v2.0.0`, Open Source)](https://cogify.me/wheelify)** ([Source](https://github.com/Shubham-sharma8/wheelify)) — 16-tool radial command workspace (`⌥ Space`) with clipboard history, inline math, live currency converter, and AI.

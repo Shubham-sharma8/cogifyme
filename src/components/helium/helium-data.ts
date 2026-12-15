@@ -614,14 +614,14 @@ export interface FaqItem {
 
 export const HELIUM_FAQS: FaqItem[] = [
   {
-    question: "what is helium and what's new in v0.0.3 (build 3)?",
+    question: "what is helium and what's new in v1.0.0 (build 4)?",
     answer:
-      "helium is an open-source (MIT) native macOS app that mounts a real local drive at /Volumes/Helium in Finder while using Zero bytes on disk (0 B on disk) on your Mac's internal SSD. Helium v0.0.3 (Build 3) adds a built-in GitHub Releases Auto-Updater (Settings → Updates) with 1-click in-place .dmg installation, persistent multi-account Google Drive OAuth refresh-token recovery across reboots, and a refined menu bar & pool workspace layout—on top of 25+ multi-protocol presets (Google Drive Pool with 64 MiB RAID-0 striping, S3, Cloudflare R2, Backblaze B2, WebDAV, SFTP/SSH, SMB/Bonjour, BYOK Dropbox/OneDrive/Box, and External SSDs), 5-Step Safe-Write Verification, Scheduled Add-Only Mac Backups (⌘⇧K), Time Travel Snapshots & 'Then vs. Now' Diffing (⌘⇧Y), a Right-Hand File Inspector with Conflict Resolution, and Activity & Health (⌘⇧A).",
+      "helium is an open-source (MIT) native macOS app that mounts a real local drive at /Volumes/Helium in Finder while using Zero bytes on disk (0 B on disk) on your Mac's internal SSD. Helium v1.0.0 (Build 4) packages the universal macOS release into a slimmed 6.3 MB Apple Developer ID signed and notarized Helium.dmg installer with a built-in GitHub Releases Auto-Updater (Settings → Updates), persistent multi-account Google Drive OAuth refresh-token recovery across reboots, 25+ multi-protocol presets (Google Drive Pool with 64 MiB RAID-0 striping, S3, Cloudflare R2, Backblaze B2, WebDAV, SFTP/SSH, SMB/Bonjour, BYOK Dropbox/OneDrive/Box, and External SSDs), 5-Step Safe-Write Verification, Scheduled Add-Only Mac Backups (⌘⇧K), Time Travel Snapshots & 'Then vs. Now' Diffing (⌘⇧Y), a Right-Hand File Inspector with Conflict Resolution, and Activity & Health (⌘⇧A).",
   },
   {
-    question: "how does the new auto-updater work in v0.0.3?",
+    question: "how does the auto-updater work in v1.0.0?",
     answer:
-      "in Helium v0.0.3, Settings → Updates directly queries github.com/Shubham-sharma8/helium/releases for new versions, shows the full release notes inside the app, and lets you automatically or in 1 click download the signed .dmg and install the update in place to /Applications/Helium.app without losing your mounted pool or OAuth sessions.",
+      "in Helium v1.0.0, Settings → Updates directly queries github.com/Shubham-sharma8/helium/releases for new versions, shows the full release notes inside the app, and lets you automatically or in 1 click download the signed .dmg and install the update in place to /Applications/Helium.app without losing your mounted pool or OAuth sessions.",
   },
   {
     question: "how does multi-google-drive & multi-cloud pooling work?",
@@ -646,6 +646,6 @@ export const HELIUM_FAQS: FaqItem[] = [
   {
     question: "what are the system requirements and where can i find previous releases?",
     answer:
-      "helium v0.0.3 (Build 3) is an 8.4 MB (8,842,531 bytes) universal native macOS installer supporting Apple Silicon (M1, M2, M3, M4) and Intel Macs running macOS 15.4+ or macOS 26 Tahoe. You can view the full What's New changelog and download previous versions (v0.0.2 and v0.0.1) on cogify.me/helium/releases or github.com/Shubham-sharma8/helium/releases.",
+      "helium v1.0.0 (Build 4) is a 6.3 MB (6,555,938 bytes) universal native macOS installer supporting Apple Silicon (M1, M2, M3, M4) and Intel Macs running macOS 15.4+ or macOS 26 Tahoe. You can view the full What's New changelog and download archived previous versions (v0.0.3, v0.0.2, and v0.0.1) on cogify.me/helium/releases or github.com/Shubham-sharma8/helium/releases.",
   },
 ];
